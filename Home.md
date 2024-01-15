@@ -1,0 +1,12 @@
+Welcome to the Skyrim-How-To wiki!
+
+## Mover objeto
+
+* Pinchar con click izquierdo el objeto teniendo la consola abierta.
+* Con click derecho, se anula la selección
+* GetPos X/Y/Z, SetPos X/Y/Z, GetAngle X/Y/Z, SetAngle X/Y/Z
+* Para que se aplique el SetAngle sin cerrar la consola, hacer un SetPos
+
+## Mundo submarino
+
+## Nadar en el aire
