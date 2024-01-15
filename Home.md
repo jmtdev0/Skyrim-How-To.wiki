@@ -2,6 +2,8 @@ Welcome to the Skyrim-How-To wiki!
 
 ## Mover objeto
 
+_Para que las cosas se queden en el aire, hay que tener la colisión quitada (tcl). Pero con la colisión en off, no se puede mover el objeto pulsándolo de forma normal._
+
 * Pinchar con click izquierdo el objeto teniendo la consola abierta.
 * Con click derecho, se anula la selección
 * GetPos X/Y/Z, SetPos X/Y/Z, GetAngle X/Y/Z, SetAngle X/Y/Z
