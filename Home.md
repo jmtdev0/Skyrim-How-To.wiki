@@ -17,6 +17,15 @@ Welcome to the Skyrim-How-To wiki!
 * GetPos X/Y/Z, SetPos X/Y/Z, GetAngle X/Y/Z, SetAngle X/Y/Z
 * Para que se aplique el SetAngle sin cerrar la consola, hacer un SetPos
 
+### ComPositions
+
+<details>
+  <summary>ComPositions</summary>
+  
+![image](https://github.com/jmtdev0/Skyrim-How-To/assets/36266998/c78e1891-c768-4eae-8245-59b0d2022617)  
+
+</details>
+
 ## Mundo submarino
 
 ## Nadar en el aire
