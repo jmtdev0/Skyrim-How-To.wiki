@@ -29,3 +29,7 @@ Welcome to the Skyrim-How-To wiki!
 ## Mundo submarino
 
 ## Nadar en el aire
+
+## Cómo ser negro / transparente / llevar fuego que no se apaga 👍
+
+Básicamente con el comando _tai_ y la perk de Guerrero Sombrío. La invisibilidad al agacharse no se va y los efectos de hielo, fuego, ventisca, etc., no se van.
