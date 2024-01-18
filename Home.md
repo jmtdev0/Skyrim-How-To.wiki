@@ -32,7 +32,8 @@ Welcome to the Skyrim-How-To wiki!
 
 ## Cómo ser negro / transparente / llevar fuego que no se apaga 👍
 
-Básicamente con el comando _tai_ y la perk de Guerrero Sombrío. La invisibilidad al agacharse no se va y los efectos de hielo, fuego, ventisca, etc., no se van.
+* Básicamente con el comando _tai_ y la perk de Guerrero Sombrío. La invisibilidad al agacharse no se va y los efectos de hielo, fuego, ventisca, etc., no se van.
+* Bueno, en realidad es todo cuestión del comando. Si te tomas una poción de invisibilidad, no bajan los segundos del efecto.
 
 <details>
   <summary>Fotitos que van muy duras</summary>
