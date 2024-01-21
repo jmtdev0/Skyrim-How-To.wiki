@@ -22,7 +22,9 @@ Welcome to the Skyrim-How-To wiki!
 <details>
   <summary>ComPositions</summary>
   
-![image](https://github.com/jmtdev0/Skyrim-How-To/assets/36266998/c78e1891-c768-4eae-8245-59b0d2022617)  
+![image](https://github.com/jmtdev0/Skyrim-How-To/assets/36266998/c78e1891-c768-4eae-8245-59b0d2022617)
+
+![20240121042158_1](https://github.com/jmtdev0/Skyrim-How-To/assets/36266998/006da368-0faf-4563-87e7-347da6f55542)
 
 </details>
 
